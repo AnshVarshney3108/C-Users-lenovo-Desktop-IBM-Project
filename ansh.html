@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ansh Varshney's student portfolio website">
+  <title>Ansh Varshney | Portfolio</title>
+  <link rel="stylesheet" href="ansh.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="Ansh Varshney home">Ansh Varshney</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Project details</a>
+      <a href="#skills">Skills</a>
+      <a href="#recommendations">Recommendations</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Ansh <span>Varshney</span></h1>
+        <h2>First-year IT student & aspiring developer</h2>
+        <p class="intro">I enjoy turning ideas into useful digital experiences, learning new technologies, and building practical projects that solve everyday problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#recommendations">Recommendations</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Developer illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <div class="code-line"><span>01</span> <b>while</b> (learning) {</div>
+          <div class="code-line indent"><span>02</span> buildProjects();</div>
+          <div class="code-line indent"><span>03</span> solveProblems();</div>
+          <div class="code-line"><span>04</span> }</div>
+          <div class="terminal-cursor">▌</div>
+        </div>
+        <div class="floating-chip">✦ Curious mind</div>
+      </div>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2></div>
+      <div class="about-card">
+        <div class="profile-art" role="img" aria-label="Illustrated profile avatar">
+          <div class="avatar-circle"><span>AV</span></div>
+          <div class="avatar-caption">LEARN · BUILD · GROW</div>
+        </div>
+        <div class="about-text">
+          <h3>Hey! I'm Ansh.</h3>
+          <p>I am a first-year B.Tech Information Technology student at KIET Group of Institutions. I am building a strong foundation in programming, web development, and problem-solving.</p>
+          <p>I like learning by doing — from writing C++ programs to experimenting with Arduino and IoT. My goal is to become a skilled developer and create technology that makes a positive difference.</p>
+          <div class="about-tags"><span>📍 India</span><span>🎓 B.Tech IT</span><span>💡 Always learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="projects">
+      <div class="section-heading"><p class="eyebrow">WHAT I'VE BEEN BUILDING</p><h2>Project details</h2><p class="section-subtitle">A few hands-on projects where I apply what I learn.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-icon purple">⌁</div><p class="project-number">PROJECT 01</p><h3>Smart Parking Slot Alert</h3><p>An Arduino-based prototype that detects vehicle presence using an ultrasonic sensor and gives an occupancy alert through a buzzer and status display.</p><div class="tags"><span>Arduino</span><span>Ultrasonic Sensor</span><span>C++</span></div></article>
+        <article class="project-card"><div class="project-icon blue">♨</div><p class="project-number">PROJECT 02</p><h3>IoT Fire Alert System</h3><p>A beginner-friendly safety prototype that monitors environmental conditions and triggers an alert when a possible fire condition is detected.</p><div class="tags"><span>IoT</span><span>Arduino</span><span>Sensors</span></div></article>
+        <article class="project-card"><div class="project-icon orange">▤</div><p class="project-number">PROJECT 03</p><h3>Personal Portfolio Website</h3><p>A responsive single-page website built to introduce my background, showcase projects and skills, and collect recommendations.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills</h2><p class="section-subtitle">Technologies I'm learning and using in my projects.</p></div>
+      <div class="skills-grid">
+        <div class="skill-card"><div class="skill-logo html-logo">5</div><div><h3>HTML5</h3><p>Semantic page structure</p></div></div>
+        <div class="skill-card"><div class="skill-logo css-logo">3</div><div><h3>CSS3</h3><p>Layouts and responsive design</p></div></div>
+        <div class="skill-card"><div class="skill-logo js-logo">JS</div><div><h3>JavaScript</h3><p>Interactive web experiences</p></div></div>
+        <div class="skill-card"><div class="skill-logo cpp-logo">C++</div><div><h3>C++</h3><p>Programming fundamentals</p></div></div>
+        <div class="skill-card"><div class="skill-logo arduino-logo">⌁</div><div><h3>Arduino & IoT</h3><p>Sensor-based prototypes</p></div></div>
+        <div class="skill-card"><div class="skill-logo git-logo">⌘</div><div><h3>Problem Solving</h3><p>Logical thinking and practice</p></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap recommendations-section" id="recommendations">
+      <div class="section-heading"><p class="eyebrow">KIND WORDS</p><h2>Recommendations</h2><p class="section-subtitle">Encouraging feedback from people I've worked and learned with.</p></div>
+      <div class="recommendation-grid" id="recommendationList">
+        <blockquote class="quote-card"><span class="quote-mark">“</span><p>Ansh is enthusiastic about learning new technologies and puts genuine effort into understanding how things work.</p><cite>— Project teammate</cite></blockquote>
+        <blockquote class="quote-card"><span class="quote-mark">“</span><p>He approaches practical tasks with curiosity and is willing to experiment, learn from mistakes, and improve.</p><cite>— Classmate</cite></blockquote>
+        <blockquote class="quote-card"><span class="quote-mark">“</span><p>Ansh is developing a good foundation in programming and shows a positive attitude toward teamwork.</p><cite>— Learning partner</cite></blockquote>
+      </div>
+
+      <div class="recommendation-form-wrap">
+        <div><p class="eyebrow">ADD A NOTE</p><h3>Leave a recommendation</h3><p class="form-hint">Share a short message or feedback.</p></div>
+        <form id="recommendationForm">
+          <label for="recommenderName">Your name <span>(optional)</span></label>
+          <input id="recommenderName" name="name" type="text" placeholder="Enter your name">
+          <label for="recommendationText">Your recommendation</label>
+          <textarea id="recommendationText" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="button primary submit-button" type="submit">Submit recommendation <span>→</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="home-button" href="#home" aria-label="Back to home" title="Back to home">⌂</a>
+  <footer><p>Designed & built by <strong>Ansh Varshney</strong></p><p>© <span id="year"></span> · Keep learning. Keep creating.</p></footer>
+
+  <div class="modal-backdrop" id="confirmationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal">
+      <div class="success-icon">✓</div><h2 id="modalTitle">Thank you!</h2>
+      <p>Your recommendation has been added successfully.</p>
+      <button class="button primary" id="closeModal" type="button">Close</button>
+    </div>
+  </div>
+  <script src="ansh.js"></script>
+</body>
+</html>
